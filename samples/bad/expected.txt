@@ -1,0 +1,21 @@
+- - shape info: field-count-runs: 9 x 6, 4 x 1, 5 x 1, 9 x 5, 4 x 2, 8 x 2
+3 1991-08-23 columns-by-era error: column-before-start: pmms15 has a value before 1991-08-30
+4 1993-12-04 date-label info: irregular-early-date: Saturday label before 2004-01-08 (Friday expected)
+5 2004-12-22 date-label warn: wednesday-unexplained: Wednesday label and the next day is not a listed Thursday holiday
+6 2015-12-31 columns-by-era warn: early-spread-value: pmms51spread has a value before 2016-01-07
+7 2021-11-11 date-label warn: holiday-thursday: Thursday label on a listed holiday (Wednesday publication expected)
+8 2022-11-17 columns-by-era error: retired-column-value: pmms30p has a value after 2022-11-10
+8 2022-11-17 columns-by-era info: methodology-break: survey now from Loan Product Advisor applications; do not splice without a flag
+9 2022-12-01 shape error: bad-field-count: 5 fields; expected 4, 8 or 9
+10 2022-12-08 shape error: bad-number: pmms30 is not a decimal number
+11 2022-12-15 shape error: rate-range: pmms30=26.00 is outside 0 < value <= 25
+12 2022-12-15 date-label error: duplicate-date: same date as line 11
+13 2022-12-08 date-label error: date-order: earlier than line 12 (2022-12-15)
+14 - shape error: bad-date: date is not M/D/YYYY or not a real date
+16 2026-01-02 date-label error: unexpected-weekday: Friday label from 2004-01-08 (Thursday expected, or Wednesday before a listed Thursday holiday)
+16 2026-01-02 calendar error: not-in-calendar: date is not a publication date in the calendar
+cal:2 2025-12-24 calendar info: uncovered-day: no survey window covers this day
+cal:3 2025-12-31 calendar error: missing-week: calendar publication date has no data row
+cal:4 2026-01-08 calendar error: bad-window: window does not begin on a Thursday
+cal:4 2026-01-08 calendar warn: window-gap: window begins 3 days after the previous window ends (2025-12-30); 1 or 2 expected
+cal:5 2026-01-15 calendar error: bad-window: window does not end the day before publication

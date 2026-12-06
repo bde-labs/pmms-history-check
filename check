@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t .
+status=0
+out=$(python3 -B -m pmms_history_check samples/clean/history.csv --calendar samples/clean/calendar.csv --windows) || status=$?
+[ "$status" -eq 0 ]
+[ "$out" = "$(cat samples/clean/expected.txt)" ]
+status=0
+out=$(python3 -B -m pmms_history_check samples/bad/history.csv --calendar samples/bad/calendar.csv) || status=$?
+[ "$status" -eq 1 ]
+[ "$out" = "$(cat samples/bad/expected.txt)" ]
+status=0
+python3 -B -m pmms_history_check samples/clean/calendar.csv > /dev/null 2>&1 || status=$?
+[ "$status" -eq 2 ]
+[ -z "$(find . \( -name __pycache__ -o -name '*.pyc' \) -print)" ]

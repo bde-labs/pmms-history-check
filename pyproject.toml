@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pmms-history-check"
+version = "0.1.0"
+description = "Check saved Freddie Mac mortgage rate history CSV files for structural and calendar errors."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["mortgage", "csv", "validation", "freddie-mac", "rates"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Utilities"]
+dependencies = []
+
+[project.scripts]
+pmms-history-check = "pmms_history_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/pmms-history-check"
+Repository = "https://github.com/bde-labs/pmms-history-check"
+Issues = "https://github.com/bde-labs/pmms-history-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["pmms_history_check*"]
