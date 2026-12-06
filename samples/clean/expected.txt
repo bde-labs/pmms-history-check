@@ -1,0 +1,16 @@
+- - shape info: field-count-runs: 9 x 4, 4 x 4, 8 x 3, 9 x 1
+2 2003-12-26 window info: survey-window: unknown (no calendar row and no date rule for this label)
+3 2004-01-08 window info: survey-window: 2004-01-01..2004-01-07 (date rule)
+4 2022-11-03 window info: survey-window: 2022-10-27..2022-11-02 (date rule)
+5 2022-11-10 window info: survey-window: 2022-11-03..2022-11-09 (date rule)
+6 2022-11-17 columns-by-era info: methodology-break: survey now from Loan Product Advisor applications; do not splice without a flag
+6 2022-11-17 window info: survey-window: 2022-11-10..2022-11-16 (date rule)
+7 2022-11-23 window info: survey-window: 2022-11-17..2022-11-22 (date rule)
+8 2025-12-24 window info: survey-window: 2025-12-18..2025-12-23 (calendar)
+9 2025-12-31 window info: survey-window: 2025-12-25..2025-12-30 (calendar)
+10 2026-01-08 window info: survey-window: 2026-01-01..2026-01-07 (calendar)
+11 2026-09-17 window info: survey-window: 2026-09-10..2026-09-16 (date rule)
+12 2026-11-25 window info: survey-window: 2026-11-19..2026-11-24 (date rule)
+13 2026-12-03 window info: survey-window: 2026-11-26..2026-12-02 (date rule)
+cal:2 2025-12-24 calendar info: uncovered-day: no survey window covers this day
+cal:3 2025-12-31 calendar info: uncovered-day: no survey window covers this day
